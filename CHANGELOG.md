@@ -11,6 +11,24 @@ All notable changes to this project are documented here. Format follows
 
 ## [Unreleased]
 
+## [0.2.0]: 2026-12-16
+
+### Added
+
+- GitHub Pages companion site live at https://jgsystemsconsulting.github.io/jgs-automotive-knowledge-packs/ (source `main` /docs). Canonical, og, and Twitter metas now resolve.
+- docs/assets/og-default.png (1200x630) so shared links render a preview image.
+
+### Changed
+
+- install.py TRUSTED_HOSTS style tidy (76020ce).
+- .gitignore excludes superpowers pipeline artifacts (15c9d99).
+- Copy install prompt button on the companion site index (652bfd7).
+- Slug-checker documentation line (e11c522).
+
+### Notes
+
+- Includes v0.1.0 (initial public release): the nhtsa-vehicle knowledge pack, automotive-signpost and functional-safety-signpost, and the /auto orchestrator. No separate v0.1.0 GitHub Release is backfilled; the v0.1.0 tag stays the historical ref.
+
 ## [0.1.0]: 2026-09-24
 
 ### Added

@@ -3,8 +3,8 @@
   "repository": "jgs-automotive-knowledge-packs",
   "sector_slug": "automotive",
   "scope": "Automotive",
-  "version": "0.1.0",
-  "updated": "2026-09-25",
+  "version": "0.2.0",
+  "updated": "2026-12-16",
   "packs": [
     {
       "slug": "nhtsa-vehicle",
