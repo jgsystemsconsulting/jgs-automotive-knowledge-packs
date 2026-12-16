@@ -11,6 +11,12 @@ All notable changes to this project are documented here. Format follows
 
 ## [Unreleased]
 
+## [0.2.1]: 2026-12-16
+
+### Fixed
+
+- Companion site no longer requests four `fonts/*.woff2` files that were never shipped (8 console 404s). Dead `@font-face` rules removed from the brand-token block; text falls back to the system mono and sans stacks.
+
 ## [0.2.0]: 2026-12-16
 
 ### Added
